@@ -1,4 +1,4 @@
-module github.com/landonthull/ganki
+module github.com/landon-thull/ganki
 
 go 1.26
 

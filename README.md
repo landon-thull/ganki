@@ -2,14 +2,14 @@
 
 A Go library for generating Anki `.apkg` files. ganki is functionally identical to the Python library [genanki](https://github.com/kerrickstaley/genanki) (v0.13.1), producing `.apkg` files that can be imported by Anki.
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/landonthull/ganki.svg)](https://pkg.go.dev/github.com/landonthull/ganki)
-[![CI](https://github.com/landonthull/ganki/actions/workflows/ci.yml/badge.svg)](https://github.com/landonthull/ganki/actions/workflows/ci.yml)
-[![Go Report Card](https://goreportcard.com/badge/github.com/landonthull/ganki)](https://goreportcard.com/report/github.com/landonthull/ganki)
+[![Go Reference](https://pkg.go.dev/badge/github.com/landon-thull/ganki.svg)](https://pkg.go.dev/github.com/landon-thull/ganki)
+[![CI](https://github.com/landon-thull/ganki/actions/workflows/ci.yml/badge.svg)](https://github.com/landon-thull/ganki/actions/workflows/ci.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/landon-thull/ganki)](https://goreportcard.com/report/github.com/landon-thull/ganki)
 
 ## Installation
 
 ```bash
-go get github.com/landonthull/ganki
+go get github.com/landon-thull/ganki
 ```
 
 ## Quick Start
@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/landonthull/ganki"
+	"github.com/landon-thull/ganki"
 )
 
 func main() {
